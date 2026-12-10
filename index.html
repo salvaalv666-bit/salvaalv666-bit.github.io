@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prevención y Conciencia sobre las Adicciones</title>
+    <style>
+        :root {
+            --primario: #1e3a8a;
+            --secundario: #2563eb;
+            --fondo: #f8fafc;
+            --texto: #1e293b;
+            --blanco: #ffffff;
+            --alerta: #dc2626;
+            --borde: #e2e8f0;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: var(--fondo);
+            color: var(--texto);
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(rgba(30, 58, 138, 0.85), rgba(37, 99, 235, 0.85)), 
+                        url('https://images.unsplash.com/photo-1573497620053-ea5300f94f21?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+            color: var(--blanco);
+            padding: 4rem 1.5rem;
+            text-align: center;
+        }
+        header h1 { font-size: 2.2rem; margin-bottom: 0.5rem; text-shadow: 0 2px 4px rgba(0,0,0,0.3); }
+        header p { opacity: 0.95; max-width: 600px; margin: 0 auto; font-size: 1.1rem; }
+        
+        main { max-width: 900px; margin: 2rem auto; padding: 0 1.5rem; }
+        
+        section {
+            background: var(--blanco);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+            margin-bottom: 2rem;
+            overflow: hidden;
+        }
+        h2 { color: var(--primario); margin-bottom: 1rem; border-bottom: 2px solid var(--borde); padding-bottom: 0.5rem; }
+        
+        .destacado-flex {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        @media (min-width: 650px) {
+            .destacado-flex { flex-direction: row; align-items: center; }
+            .destacado-flex > div { flex: 1; }
+            .destacado-flex img { flex: 1; max-width: 45%; }
+        }
+        
+        .imagen-seccion {
+            width: 100%;
+            height: auto;
+            max-height: 280px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin: 1rem 0;
+            border: 1px solid var(--borde);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        .card {
+            background: #f1f5f9;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid var(--borde);
+            display: flex;
+            flex-direction: column;
+        }
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+        .card-body {
+            padding: 1.25rem;
+        }
+        .card-body h3 { margin-bottom: 0.5rem; font-size: 1.1rem; color: var(--primario); }
+        
+        ul { padding-left: 1.5rem; margin-top: 0.5rem; }
+        li { margin-bottom: 0.5rem; }
+
+        .ayuda {
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            border-left: 5px solid var(--alerta);
+        }
+        .ayuda h2 { color: var(--alerta); border-bottom-color: #fecaca; }
+        
+        .ayuda-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        @media (min-width: 600px) {
+            .ayuda-container { flex-direction: row-reverse; align-items: center; }
+            .ayuda-info { flex: 1; }
+            .ayuda-img { width: 40%; }
+        }
+        
+        .telefono {
+            display: inline-block;
+            background: var(--alerta);
+            color: var(--blanco);
+            padding: 0.85rem 1.75rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 1rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(220, 38, 38, 0.2);
+            transition: background 0.2s;
+        }
+        .telefono:hover { background: #b91c1c; }
+        
+        footer {
+            text-align: center;
+            padding: 2.5rem;
+            color: #64748b;
+            font-size: 0.9rem;
+            background: #f1f5f9;
+            margin-top: 2rem;
+            border-top: 1px solid var(--borde);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Entendiendo las Adicciones</h1>
+        <p>Información clara, prevención y recursos de apoyo para recuperar el control y cuidar la salud mental.</p>
+    </header>
+
+    <main>
+        <!-- SECCIÓN 1: ¿Qué es una adicción? con imagen de apoyo emocional -->
+        <section>
+            <h2>¿Qué es una adicción?</h2>
+            <div class="destacado-flex">
+                <div>
+                    <p>La adicción es una enfermedad crónica del cerebro que altera los circuitos de recompensa, motivación y memoria. No es una falta de voluntad ni un fallo moral: modifica la química cerebral haciendo que la persona busque de forma compulsiva una sustancia o conducta a pesar de sus consecuencias negativas.</p>
+                </div>
+                <img src="https://images.unsplash.com/photo-1516588506540-1da399c51fc1?auto=format&fit=crop&w=500&q=80" alt="Apoyo y prevención de adicciones" class="imagen-seccion">
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: Tipos principales con imágenes por tarjeta -->
+        <section>
+            <h2>Tipos principales de adicciones</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1510563800743-aed2364902cb?auto=format&fit=crop&w=500&q=80" alt="Adicciones a sustancias químicas">
+                    <div class="card-body">
+                        <h3>Adicciones Químicas (Sustancias)</h3>
+                        <p>Dependencia física y psicológica al alcohol, tabaco/nicotina, medicamentos de prescripción, cannabis y otras sustancias ilícitas.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=500&q=80" alt="Adicciones conductuales o de comportamiento">
+                    <div class="card-body">
+                        <h3>Adicciones Conductuales</h3>
+                        <p>Compulsiones sin sustancias como el juego patológico (ludopatía), uso abusivo de videojuegos, pantallas, redes sociales o compras compulsivas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: Impacto en el cerebro con imagen médica/esquemática -->
+        <section>
+            <h2>¿Cómo afecta al cerebro?</h2>
+            <div class="destacado-flex">
+                <img src="https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=500&q=80" alt="Investigación médica y cerebro" class="imagen-seccion">
+                <div>
+                    <p>El consumo recurrente altera la producción de <strong>dopamina</strong>, el neurotransmisor del placer:</p>
+                    <ul>
+                        <li><strong>Tolerancia:</strong> El cerebro se acostumbra y exige dosis mayores para conseguir el mismo efecto.</li>
+                        <li><strong>Deterioro prefrontal:</strong> Disminuye la capacidad de juzgar riesgos y tomar decisiones razonadas.</li>
+                        <li><strong>Ansiedad constante:</strong> El sistema se desregula, produciendo malestar severo cuando no se consume.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: Señales de alerta -->
+        <section>
+            <h2>Señales de alerta</h2>
+            <p>Identificar a tiempo los síntomas permite buscar ayuda antes de que la dependencia se agrave:</p>
+            <ul>
+                <li><strong>Cambios de comportamiento:</strong> Aislamiento, irritabilidad o abandono de pasatiempos y amigos habituales.</li>
+                <li><strong>Pérdida de control:</strong> Incapacidad para limitar el tiempo, gasto o cantidad dedicada a la adicción.</li>
+                <li><strong>Problemas de salud y rutina:</strong> Alteración del sueño, descuido de la higiene, rendimiento escolar o laboral en descenso.</li>
+            </ul>
+        </section>
+
+        <!-- SECCIÓN 5: Ayuda con banner e imagen cálida -->
+        <section class="ayuda">
+            <h2>¿Necesitas apoyo o información?</h2>
+            <div class="ayuda-container">
+                <div class="ayuda-info">
+                    <p>La adicción es tratable. No tienes que pasar por esto a solas. Hay profesionales listos para escucharte con total discreción y empatía.</p>
+                    <p><strong>Línea de la Vida (México):</strong> Servicio gratuito, confidencial y disponible las 24 horas del día, los 365 días del año.</p>
+                    <a href="tel:8009112000" class="telefono">Llamar gratis: 800 911 2000</a>
+                </div>
+                <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=500&q=80" alt="Manos unidas apoyo y recuperación" class="imagen-seccion ayuda-img">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto informativo sobre prevención de adicciones • 2026</p>
+    </footer>
+
+</body>
+</html>
