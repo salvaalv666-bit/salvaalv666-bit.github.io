@@ -9,5 +9,17 @@ Quiero [agregar / actualizar / mejorar] [qué vas a cambiar en la página, por e
 
 ### Criterios de aceptación
 - [ ] El cambio se ve bien en pantalla móvil y de escritorio.
-- [ ] No se rompe ninguna sección ni enlace existente de la página.
+- [ ] No se rompe ninguna sección ni enlace existente de la página.### Descripción del problema
+Explica de forma breve qué ocurre y qué esperabas que pasara.
+
+### Pasos para reproducir
+1. Ir a `[página, sección o flujo]`
+2. Hacer clic en `[botón o acción]`
+3. Observar `[el error o comportamiento inesperado]`
+
+### Entorno
+- **Dispositivo / Plataforma:** `[Android / iOS / Windows / Linux]`
+- **Navegador o app:** `[App de GitHub / Chrome / etc.]`
+- **Captura o logs:** `[Adjunta captura o mensaje de error si aplica]`
+
 
