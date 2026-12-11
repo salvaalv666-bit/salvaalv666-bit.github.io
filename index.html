@@ -4,12 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portafolio | Salva</title>
-    <!-- Enlace a tu hoja de estilos existente -->
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-    <!-- Navegación -->
     <header>
         <nav>
             <h1>Salva</h1>
@@ -21,74 +18,48 @@
         </nav>
     </header>
 
-    <section class="reveal">Contenido</section>
     <main>
-        <section id="inicio">
+        <section id="inicio" class="reveal">
             <h2>Hola, bienvenido a mi portafolio</h2>
             <p>Aquí comparto mis proyectos, habilidades y experiencia.</p>
             <a href="#proyectos">Ver proyectos</a>
-        </section><section class="reveal">Contenido</section>
+        </section>
 
-        <!-- Sobre mí -->
-        <section id="sobre-mi">
+        <section id="sobre-mi" class="reveal">
             <h2>Sobre mí</h2>
             <p>Escribe aquí una breve descripción sobre quién eres, qué te apasiona y qué tecnologías o herramientas dominas.</p>
         </section>
 
-        <!-- Proyectos -->
-        <section id="proyectos">
+        <section id="proyectos" class="reveal">
             <h2>Mis Proyectos</h2>
-            
+
             <article class="proyecto">
                 <h3>Proyecto 1</h3>
                 <p>Breve descripción de lo que hace este proyecto y las herramientas usadas.</p>
-                <a href="https://github.com" target="_blank">Ver código</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer">Ver código</a>
             </article>
 
             <article class="proyecto">
                 <h3>Proyecto 2</h3>
                 <p>Breve descripción de lo que hace este proyecto y las herramientas usadas.</p>
-                <a href="https://github.com" target="_blank">Ver código</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer">Ver código</a>
             </article>
         </section>
 
-        <!-- Contacto -->
-        <section id="contacto">
+        <section id="contacto" class="reveal">
             <h2>Contacto</h2>
             <p>¿Quieres trabajar conmigo o saludar? Encuéntrame en:</p>
             <ul>
-                <li><a href="https://github.com" target="_blank">GitHub</a></li>
+                <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                 <li><a href="mailto:tu-correo@ejemplo.com">Correo electrónico</a></li>
             </ul>
-        </section><section class="reveal">Contenido</section>
+        </section>
     </main>
 
-    <!-- Pie de página -->
     <footer>
         <p>&copy; 2026 Salva. Todos los derechos reservados.</p>
     </footer>
 
-    <script src="script.js"
-        
-    </script>const elementos   
-      document.querySelectorAll(".reveal");
-
-const observer = new IntersectionObserver((entradas) =>
-  {
-  entradas.forEach((entrada) =>
-    {
-    if (entrada.isIntersecting) {
-      entrada.target.classList.add("visible");
-      observer.unobserve(entrada.target);
-    }
-  });
-});
-
-elementos.forEach((elemento) => 
-  
-  observer.observe(elemento));
+    <script src="script.js"></script>
 </body>
-  
-</html><section
-  
-      class="reveal">Contenido</section>
+</html>
