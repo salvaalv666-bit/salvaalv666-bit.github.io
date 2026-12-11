@@ -1,3 +1,2 @@
-mi sitio web salvador Victoriano 
-https://github.com/salvaalv666-bit
+mi sitio web salvador Victoriano github.com/salvaalv666-bit
 
