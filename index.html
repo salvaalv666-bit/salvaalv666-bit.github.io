@@ -70,10 +70,13 @@
 
     <script src="script.js"
         
-    </script>const elementos = document.querySelectorAll(".reveal");
+    </script>const elementos   
+      document.querySelectorAll(".reveal");
 
-const observer = new IntersectionObserver((entradas) => {
-  entradas.forEach((entrada) => {
+const observer = new IntersectionObserver((entradas) =>
+  {
+  entradas.forEach((entrada) =>
+    {
     if (entrada.isIntersecting) {
       entrada.target.classList.add("visible");
       observer.unobserve(entrada.target);
@@ -81,6 +84,11 @@ const observer = new IntersectionObserver((entradas) => {
   });
 });
 
-elementos.forEach((elemento) => observer.observe(elemento));
+elementos.forEach((elemento) => 
+  
+  observer.observe(elemento));
 </body>
-</html><section class="reveal">Contenido</section>
+  
+</html><section
+  
+      class="reveal">Contenido</section>
