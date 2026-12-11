@@ -1,0 +1,148 @@
+:root {
+    --color-fondo: #0f172a;
+    --color-superficie: #1e293b;
+    --color-principal: #38bdf8;
+    --color-texto: #e2e8f0;
+    --color-secundario: #94a3b8;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(15, 23, 42, 0.95);
+    border-bottom: 1px solid #334155;
+}
+
+nav {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+nav a,
+main a {
+    color: var(--color-principal);
+    text-decoration: none;
+}
+
+nav a:hover,
+main a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+section {
+    min-height: 50vh;
+    padding: 5rem 1.5rem;
+    border-bottom: 1px solid #334155;
+}
+
+h1,
+h2,
+h3 {
+    margin-bottom: 1rem;
+}
+
+p {
+    margin-bottom: 1rem;
+    color: var(--color-secundario);
+}
+
+#inicio {
+    display: grid;
+    align-content: center;
+}
+
+#inicio a,
+.proyecto a {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.65rem 1rem;
+    border: 1px solid var(--color-principal);
+    border-radius: 0.5rem;
+}
+
+#inicio a:hover,
+.proyecto a:hover {
+    background: var(--color-principal);
+    color: var(--color-fondo);
+    text-decoration: none;
+}
+
+#proyectos {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.proyecto {
+    padding: 1.5rem;
+    border: 1px solid #334155;
+    border-radius: 0.75rem;
+    background: var(--color-superficie);
+}
+
+#contacto ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+footer {
+    padding: 2rem 1rem;
+    text-align: center;
+    color: var(--color-secundario);
+}
+
+@media (max-width: 600px) {
+    nav {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 0.75rem 1.25rem;
+    }
+
+    section {
+        min-height: auto;
+        padding: 3.5rem 1.25rem;
+    }
+
+    #contacto ul {
+        flex-direction: column;
+    }
+      }
