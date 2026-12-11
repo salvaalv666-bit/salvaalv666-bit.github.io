@@ -21,13 +21,13 @@
         </nav>
     </header>
 
-    <!-- Sección Principal -->
+    <section class="reveal">Contenido</section>
     <main>
         <section id="inicio">
             <h2>Hola, bienvenido a mi portafolio</h2>
             <p>Aquí comparto mis proyectos, habilidades y experiencia.</p>
             <a href="#proyectos">Ver proyectos</a>
-        </section>
+        </section><section class="reveal">Contenido</section>
 
         <!-- Sobre mí -->
         <section id="sobre-mi">
@@ -68,6 +68,20 @@
         <p>&copy; 2026 Salva. Todos los derechos reservados.</p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js"
+        
+    </script>
+    const elementos = document.querySelectorAll(".reveal");
+
+const observer = new IntersectionObserver((entradas) => {
+  entradas.forEach((entrada) => {
+    if (entrada.isIntersecting) {
+      entrada.target.classList.add("visible");
+      observer.unobserve(entrada.target);
+    }
+  });
+});
+
+elementos.forEach((elemento) => observer.observe(elemento));
 </body>
 </html>
