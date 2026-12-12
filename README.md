@@ -22,5 +22,6 @@ Explica de forma breve qué ocurre y qué esperabas que pasara.
 - **Navegador o app:** `[App de GitHub / Chrome / etc.]`
 - **Captura o logs:** `[Adjunta captura o mensaje de error si aplica]`
 
+svb
 
 
