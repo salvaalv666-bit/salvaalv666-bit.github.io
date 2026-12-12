@@ -1,266 +1,145 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Un Día a la Vez | Experiencia, Riesgos y Apoyo Mutuo</title>
-    <style>
-        :root {
-            --bg-body: #0d1117;
-            --bg-card: #161b22;
-            --bg-highlight: #1f2937;
-            --text-main: #e6edf3;
-            --text-muted: #8b949e;
-            --accent: #38bdf8;
-            --accent-warm: #fbbf24;
-            --accent-green: #34d399;
-            --border-color: #30363d;
-        }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.65;
-            color: var(--text-main);
-            background-color: var(--bg-body);
-            max-width: 860px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-        header {
-            background: linear-gradient(rgba(13, 17, 23, 0.78), rgba(13, 17, 23, 0.92)), 
-                        url('https://unsplash.com') center/cover no-repeat;
-            border: 1px solid var(--border-color);
-            padding: 55px 25px;
-            border-radius: 12px;
-            text-align: center;
-            margin-bottom: 25px;
-        }
-        header h1 {
-            margin: 0 0 12px 0;
-            font-size: 2.3rem;
-            color: #ffffff;
-            text-shadow: 0 2px 6px rgba(0,0,0,0.6);
-        }
-        header p {
-            color: #d1d5db;
-            font-size: 1.1rem;
-            max-width: 650px;
-            margin: 0 auto 25px auto;
-        }
-        nav {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 12px;
-        }
-        nav a {
-            color: var(--accent);
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.95rem;
-            padding: 7px 14px;
-            border-radius: 6px;
-            background-color: rgba(13, 17, 23, 0.85);
-            border: 1px solid rgba(56, 189, 248, 0.3);
-            transition: background 0.2s;
-        }
-        nav a:hover {
-            background-color: rgba(56, 189, 248, 0.2);
-        }
-        section {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            padding: 28px;
-            margin-bottom: 22px;
-            border-radius: 12px;
-        }
-        h2 {
-            color: #ffffff;
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 10px;
-            margin-top: 0;
-            font-size: 1.5rem;
-        }
-        .img-seccion {
-            width: 100%;
-            height: 230px;
-            object-fit: cover;
-            border-radius: 8px;
-            margin-bottom: 18px;
-            border: 1px solid var(--border-color);
-        }
-        .historia-box {
-            background: linear-gradient(to right, rgba(56, 189, 248, 0.08), transparent);
-            border-left: 4px solid var(--accent);
-            padding: 20px;
-            border-radius: 0 8px 8px 0;
-        }
-        .contador-box {
-            text-align: center;
-            background-color: var(--bg-highlight);
-            padding: 25px;
-            border-radius: 10px;
-            border: 1px solid var(--border-color);
-        }
-        .numero-dias {
-            font-size: 3.5rem;
-            font-weight: bold;
-            color: var(--accent-green);
-            margin: 10px 0;
-        }
-        .btn-grupo {
-            display: flex;
-            justify-content: center;
-            gap: 12px;
-            flex-wrap: wrap;
-            margin-top: 15px;
-        }
-        button, .btn-link {
-            background-color: var(--accent);
-            color: #0d1117;
-            font-weight: bold;
-            border: none;
-            padding: 12px 20px;
-            border-radius: 8px;
-            cursor: pointer;
-            font-size: 1rem;
-            text-decoration: none;
-            display: inline-block;
-            transition: transform 0.1s, opacity 0.2s;
-        }
-        button:hover, .btn-link:hover {
-            opacity: 0.9;
-            transform: translateY(-1px);
-        }
-        .btn-secundario {
-            background-color: transparent;
-            color: var(--text-muted);
-            border: 1px solid var(--border-color);
-        }
-        .btn-emergencia {
-            background-color: var(--accent-warm);
-            color: #0d1117;
-            font-size: 1.05rem;
-            margin-top: 10px;
-        }
-        .grid-riesgos {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 20px;
-        }
-        .tarjeta-riesgo {
-            background-color: var(--bg-body);
-            padding: 20px;
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-        }
-        .tarjeta-riesgo h3 {
-            margin-top: 0;
-            color: var(--accent);
-        }
-        .bitacora-entrada {
-            background-color: var(--bg-highlight);
-            border-left: 4px solid var(--accent-green);
-            padding: 18px;
-            margin-bottom: 15px;
-            border-radius: 6px;
-        }
-        .bitacora-fecha {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            display: block;
-            margin-bottom: 6px;
-        }
-        .alerta-ayuda {
-            background-color: #272112;
-            border: 1px solid #785c18;
-            border-left: 5px solid var(--accent-warm);
-        }
-        .alerta-ayuda h2 {
-            color: var(--accent-warm);
-            border-bottom-color: #785c18;
-        }
-        form {
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-        }
-        label {
-            font-weight: 600;
-            font-size: 0.95rem;
-        }
-        input, textarea {
-            background-color: var(--bg-body);
-            border: 1px solid var(--border-color);
-            color: var(--text-main);
-            padding: 12px;
-            border-radius: 8px;
-            font-family: inherit;
-            font-size: 1rem;
-        }
-        input:focus, textarea:focus {
-            outline: none;
-            border-color: var(--accent);
-        }
-        footer {
-            text-align: center;
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            margin-top: 35px;
-            padding-bottom: 20px;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d1117">
+  <meta name="description" content="Información honesta sobre los riesgos del cristal y apoyo para avanzar un día a la vez.">
+  <title>Un Día a la Vez | Apoyo y prevención</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-    <header>
-        <h1>Un Día a la Vez: Hablemos del Cristal</h1>
-        <p>Un espacio honesto creado desde la experiencia real. Información sin filtros sobre los riesgos de la metanfetamina y una red de apoyo mutuo para salir adelante.</p>
-        <nav>
-            <a href="#mi-historia">Mi Propósito</a>
-            <a href="#contador">Contador de Avance</a>
-            <a href="#riesgos">Riesgos Reales</a>
-            <a href="#bitacora">Bitácora</a>
-            <a href="#ayuda">Pedir Ayuda</a>
-            <a href="#contacto">Escríbeme</a>
-        </nav>
-    </header>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="nav-logo" href="#inicio">Un Día a la Vez</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menú</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#mi-historia">Mi propósito</a>
+        <a href="#contador">Contador</a>
+        <a href="#riesgos">Riesgos</a>
+        <a href="#bitacora">Bitácora</a>
+        <a href="#ayuda">Ayuda</a>
+      </div>
+    </nav>
 
-    <section id="mi-historia">
+    <div class="hero" id="inicio">
+      <p class="eyebrow">Experiencia, respeto y apoyo mutuo</p>
+      <h1>Hablemos del cristal</h1>
+      <p class="hero-copy">Información clara sobre los riesgos y un espacio honesto para acompañarnos en la recuperación.</p>
+      <div class="hero-actions">
+        <a class="button" href="#contador">Ver mi contador</a>
+        <a class="button button-secondary" href="#ayuda">Buscar apoyo</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section id="mi-historia" class="section reveal">
+      <div>
+        <p class="eyebrow">Mi propósito</p>
         <h2>Por qué creé este espacio</h2>
-        <img src="https://unsplash.com" alt="Personas apoyándose mutuamente" class="img-seccion">
-        <div class="historia-box">
-            <p><strong>Hola, soy Salvador.</strong> No escribo esto desde un escritorio médico ni juzgando a nadie; lo escribo como alguien que conoce en carne propia lo que es consumir cristal y luchar contra esta adicción.</p>
-            <p>Creé esta página con un doble propósito: <strong>buscar apoyo para mi propio proceso y tenderte la mano si estás pasando por lo mismo.</strong> A veces sentimos que nadie nos entiende o nos da miedo hablar por temor al rechazo. Aquí quiero que encontremos información clara sobre lo que esta sustancia le hace a nuestro cuerpo y mente, pero sobre todo, un lugar donde acompañarnos para dar el paso hacia la recuperación.</p>
-        </div>
+      </div>
+      <div class="story-card">
+        <p><strong>Hola, soy Salvador.</strong> Escribo esto desde la experiencia real de consumir cristal y luchar contra esta adicción, no desde un escritorio médico ni desde el juicio.</p>
+        <p>Este sitio busca tender una mano y abrir un lugar seguro para hablar. Sentir miedo, vergüenza o agotamiento no te hace débil. Pedir ayuda es un paso valiente.</p>
+      </div>
     </section>
 
-    <section id="contador">
-        <h2>Mi Contador: Un día a la vez</h2>
-        <p>Cada día sin consumo o cada paso hacia pedir ayuda cuenta. Usa este contador personal (se guarda automáticamente en tu dispositivo) para llevar tu propio registro:</p>
-        <div class="contador-box">
-            <span>Días sumando bienestar:</span>
-            <div class="numero-dias" id="dias-cuenta">0</div>
-            <div class="btn-grupo">
-                <button onclick="sumarDia()">+ Sumar 1 día</button>
-                <button class="btn-secundario" onclick="reiniciarDias()">Volver a empezar (sin culpa)</button>
-            </div>
-        </div>
+    <section id="contador" class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Mi registro personal</p>
+        <h2>Un día a la vez</h2>
+        <p>El contador calcula los días desde la fecha que elijas. Queda guardado únicamente en este dispositivo.</p>
+      </div>
+      <div class="counter-card">
+        <span class="counter-label">Días sumando bienestar</span>
+        <strong class="counter-number" id="dias-cuenta" aria-live="polite">0</strong>
+        <p id="fecha-inicio" class="counter-date">Sin fecha de inicio registrada</p>
+        <form id="contador-form" class="counter-form">
+          <label for="fecha-inicio-input">Fecha de inicio</label>
+          <div class="counter-controls">
+            <input id="fecha-inicio-input" name="fecha-inicio" type="date" required>
+            <button class="button" type="submit">Actualizar</button>
+          </div>
+        </form>
+        <button id="reiniciar-contador" class="button button-secondary" type="button">Volver a empezar hoy</button>
+        <p class="counter-note">Una recaída no borra tu historia ni invalida tu esfuerzo.</p>
+      </div>
     </section>
 
-    <section id="riesgos">
-        <h2>Lo que el cristal le hace a nuestro cuerpo</h2>
-        <img src="https://unsplash.com" alt="Representación de la actividad cerebral y el sistema nervioso" class="img-seccion">
-        <p>Conocer los riesgos reales nos ayuda a tomar conciencia de por qué es urgente detenernos y buscar apoyo profesional:</p>
-        <div class="grid-riesgos">
-            <div class="tarjeta-riesgo">
-                <h3>A Corto Plazo</h3>
-                <ul>
-                    <li><strong>Corazón al límite:</strong> Taquicardia severa, presión alta y riesgo de infarto o arritmias incluso en jóvenes.</li>
-                    <li><strong>Desgaste extremo:</strong> Insomnio de varios días, deshidratación y falta total de apetito.</li>
-                    <li><strong>Golpe de calor:</strong> Aumento peligroso de la temperatura corporal.</li>
-                    <li><strong>Mente alterada:</strong> Ansiedad intensa, desesperación, impulsividad y cambios bruscos de humor.</li>
-                </ul>
-            </div>
-            <div class="tarjeta-riesgo">
-                <h3>A Largo Plazo</h3>
-                
+    <section id="riesgos" class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Conocer puede ayudar a prevenir</p>
+        <h2>Lo que el cristal le hace al cuerpo y la mente</h2>
+      </div>
+      <div class="risk-grid">
+        <article class="risk-card">
+          <h3>A corto plazo</h3>
+          <ul>
+            <li><strong>Corazón:</strong> taquicardia, presión alta y riesgo de infarto o arritmia.</li>
+            <li><strong>Desgaste:</strong> insomnio, deshidratación y pérdida de apetito.</li>
+            <li><strong>Temperatura:</strong> peligro de golpe de calor y convulsiones.</li>
+            <li><strong>Mente:</strong> ansiedad intensa, paranoia, impulsividad y psicosis.</li>
+          </ul>
+        </article>
+        <article class="risk-card">
+          <h3>A largo plazo</h3>
+          <ul>
+            <li>Daño al corazón, hígado y función cerebral.</li>
+            <li>Pérdida de memoria, concentración y capacidad de tomar decisiones.</li>
+            <li>Depresión, ansiedad persistente y episodios psicóticos.</li>
+            <li>Problemas dentales, lesiones cutáneas y desnutrición.</li>
+            <li>Riesgo de sobredosis, especialmente si se mezcla con otras sustancias.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="medical-note"><strong>Ante síntomas como dolor de pecho, dificultad para respirar, convulsiones, fiebre alta o desorientación, llama a emergencias inmediatamente.</strong></p>
+    </section>
+
+    <section id="bitacora" class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Escribe para soltar</p>
+        <h2>Mi bitácora</h2>
+        <p>Tus entradas permanecen en este dispositivo y puedes borrarlas cuando quieras.</p>
+      </div>
+      <form id="bitacora-form" class="journal-form">
+        <label for="bitacora-texto">¿Cómo me siento hoy?</label>
+        <textarea id="bitacora-texto" name="entrada" rows="5" maxlength="1000" required placeholder="Puedo escribir sin juzgarme..."></textarea>
+        <button class="button" type="submit">Guardar entrada</button>
+      </form>
+      <div id="bitacora-lista" class="journal-list" aria-live="polite"></div>
+    </section>
+
+    <section id="ayuda" class="section help-section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">No tienes que hacerlo solo</p>
+        <h2>Pedir ayuda puede cambiarlo todo</h2>
+      </div>
+      <div class="help-grid">
+        <article>
+          <h3>En una crisis inmediata</h3>
+          <p>Si estás en peligro o puedes perder el control, aléjate de las sustancias, acércate a una persona de confianza y llama a emergencias.</p>
+          <a class="button button-warm" href="tel:911">Llamar al 911</a>
+        </article>
+        <article>
+          <h3>Apoyo profesional</h3>
+          <p>Busca atención médica, salud mental o un centro especializado cercano. Las señales de abstinencia y algunos riesgos pueden requerir supervisión.</p>
+          <a class="button button-secondary" href="https://www.gob.mx/salud/cjns/acciones-y-programas/linea-de-la-vida" target="_blank" rel="noopener noreferrer">Conocer opciones oficiales</a>
+        </article>
+        <article>
+          <h3>Apoyo entre pares</h3>
+          <p>Una persona de confianza puede acompañarte a una reunión, cita o llamada. Enviar “necesito apoyo ahora” puede ser suficiente para empezar.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Un Día a la Vez</strong> · La información no sustituye atención médica profesional.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
